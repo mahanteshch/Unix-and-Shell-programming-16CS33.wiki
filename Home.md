@@ -1,3 +1,4 @@
+[getfacl]([getfacl](https://github.com/mahanteshch/Unix-and-Shell-programming-16CS33/blob/master/getfacl.PNG))
 Welcome to the Unix-and-Shell-programming-16CS33 wiki!
 NAME                                                                                                                                                           
        getfacl - get file access control lists                                                                                                                 
@@ -73,5 +74,4 @@ DESCRIPTION
                                                                                                                                                                
        -p, --absolute-names                                                                                                                                    
            Do not strip leading slash characters (`/'). The default behavior is to strip leading slash characters.
-
-  ![getfacl]([getfacl](https://github.com/mahanteshch/Unix-and-Shell-programming-16CS33/blob/master/getfacl.PNG))      
+   
