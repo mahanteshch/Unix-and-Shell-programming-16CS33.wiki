@@ -72,4 +72,5 @@ DESCRIPTION
            ters, which helps in spotting those entries.                                                                                                        
                                                                                                                                                                
        -p, --absolute-names                                                                                                                                    
-           Do not strip leading slash characters (`/'). The default behavior is to strip leading slash characters.          
+           Do not strip leading slash characters (`/'). The default behavior is to strip leading slash characters.  
+[getfacl](https://github.com/mahanteshch/Unix-and-Shell-programming-16CS33/blob/master/getfacl.PNG)        
